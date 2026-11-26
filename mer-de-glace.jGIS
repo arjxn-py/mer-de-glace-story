@@ -1,0 +1,19 @@
+{
+  "annotations": {},
+  "layerTree": [],
+  "layers": {},
+  "metadata": {},
+  "options": {
+    "mapAdapter": "maplibre",
+    "projection": "EPSG:3857",
+    "longitude": 6.93,
+    "latitude": 45.9,
+    "zoom": 11.8,
+    "pitch": 0.0,
+    "bearing": 200.0
+  },
+  "presets": {},
+  "schemaVersion": "0.7.3",
+  "sources": {},
+  "stories": {}
+}
