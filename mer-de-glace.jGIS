@@ -1,0 +1,1364 @@
+{
+  "annotations": {},
+  "layerTree": [
+    "bb243c2d-f154-4318-a5cc-5a55ab5cb1f1",
+    "d343ef1c-0007-43dd-848b-d5da91f2904e",
+    "6317cacd-d11a-43aa-9e3a-49bb8e11c253",
+    "bb794729-2059-407a-8a90-372d1ed9a6ff",
+    "e801eca0-17fc-4d38-a9f7-6d2de9288fa7",
+    "72970179-a57a-42f8-8651-930e6977c1a6",
+    "ea0204a9-23d5-40d4-9918-be4d7f21a9af",
+    "d6e91217-142a-4a36-9194-8474bec0b48d",
+    "7dc7c29e-a207-4abb-a675-794a5d18440a",
+    "89e150fb-598a-4bfa-94a8-c185d2a4e790",
+    "75d732c8-6bb3-4426-a0ce-c32524a197c0",
+    "654e7f1d-2994-4770-8a27-beed155ac335",
+    "4163d8f8-8ce7-4b6e-9569-506482057ff5",
+    "e79b1564-7954-4a6a-a115-bcd625723c04",
+    "e522f219-cb9c-48e1-902c-2e504d2e2cbe",
+    "64001927-75b3-4a85-909e-216b0a0833fb"
+  ],
+  "layers": {
+    "d343ef1c-0007-43dd-848b-d5da91f2904e": {
+      "parameters": {
+        "opacity": 1.0,
+        "declutter": false,
+        "symbologyState": {
+          "stopsOverride": null,
+          "joinStyle": "round",
+          "strokeWidth": 1.25,
+          "vmin": null,
+          "fillColor": null,
+          "capStyle": "round",
+          "method": "color",
+          "strokeFollowsFill": false,
+          "rules": null,
+          "fallbackColor": null,
+          "mode": "equal interval",
+          "radius": 5.0,
+          "layers": [
+            {
+              "preprocess": null,
+              "when": null,
+              "id": "c9ac2ad5-078b-4a77-9b7d-f2642906f08f",
+              "rules": [
+                {
+                  "when": null,
+                  "fields": null,
+                  "mappings": [
+                    {
+                      "fields": null,
+                      "encodings": [
+                        "fill-color"
+                      ],
+                      "scale": {
+                        "scheme": "constant_rgba",
+                        "params": {
+                          "value": [
+                            255.0,
+                            79.0,
+                            216.0,
+                            0.12
+                          ]
+                        }
+                      }
+                    }
+                  ],
+                  "whenOp": null,
+                  "id": "1d82737d-7f36-4e91-9df7-0b86cf499ee2"
+                },
+                {
+                  "id": "d1abd252-44e8-453d-b06c-87a2076d676f",
+                  "fields": null,
+                  "whenOp": null,
+                  "mappings": [
+                    {
+                      "fields": null,
+                      "scale": {
+                        "scheme": "constant_rgba",
+                        "params": {
+                          "value": [
+                            255.0,
+                            79.0,
+                            216.0,
+                            1.0
+                          ]
+                        }
+                      },
+                      "encodings": [
+                        "stroke-color"
+                      ]
+                    }
+                  ],
+                  "when": null
+                },
+                {
+                  "whenOp": null,
+                  "fields": null,
+                  "id": "cc95a5ac-03d2-4148-b05f-2ce68de26941",
+                  "mappings": [
+                    {
+                      "encodings": [
+                        "stroke-width"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": 4.0
+                        },
+                        "scheme": "constant_num"
+                      },
+                      "fields": null
+                    }
+                  ],
+                  "when": null
+                }
+              ],
+              "whenOp": null
+            }
+          ],
+          "vmax": null,
+          "geometryType": null,
+          "reverseRamp": false,
+          "colorRamp": "viridis",
+          "strokeColor": null,
+          "nClasses": 9.0
+        },
+        "source": "7eb3c2c4-6339-49c3-b9eb-1d6bf7aadf88",
+        "color": {}
+      },
+      "visible": true,
+      "name": "1967",
+      "filters": null,
+      "type": "VectorLayer"
+    },
+    "654e7f1d-2994-4770-8a27-beed155ac335": {
+      "visible": true,
+      "name": "2003",
+      "filters": null,
+      "type": "StorySegmentLayer",
+      "parameters": {
+        "enableIdentify": false,
+        "layerOverride": [
+          {
+            "targetLayer": "d343ef1c-0007-43dd-848b-d5da91f2904e",
+            "opacity": 1.0,
+            "visible": true,
+            "color": {},
+            "sourceProperties": {},
+            "symbologyState": {}
+          },
+          {
+            "sourceProperties": {},
+            "visible": false,
+            "opacity": 1.0,
+            "symbologyState": {},
+            "color": {},
+            "targetLayer": "6317cacd-d11a-43aa-9e3a-49bb8e11c253"
+          },
+          {
+            "opacity": 1.0,
+            "targetLayer": "bb794729-2059-407a-8a90-372d1ed9a6ff",
+            "symbologyState": {},
+            "sourceProperties": {},
+            "color": {},
+            "visible": true
+          },
+          {
+            "targetLayer": "e801eca0-17fc-4d38-a9f7-6d2de9288fa7",
+            "visible": false,
+            "symbologyState": {},
+            "color": {},
+            "opacity": 1.0,
+            "sourceProperties": {}
+          },
+          {
+            "color": {},
+            "targetLayer": "72970179-a57a-42f8-8651-930e6977c1a6",
+            "sourceProperties": {},
+            "opacity": 1.0,
+            "visible": false,
+            "symbologyState": {}
+          }
+        ],
+        "transition": {
+          "type": "linear",
+          "time": 1.5
+        },
+        "pitch": 50.0,
+        "zoom": 14.5,
+        "extent": [
+          770609.1750164363,
+          5770499.273424398,
+          770609.1750164363,
+          5770499.273424398
+        ],
+        "bearing": 90.0,
+        "content": {
+          "panelWidth": "24rem",
+          "paneAlignment": "end",
+          "imageCaption": "",
+          "image": "",
+          "attachments": {},
+          "contentMode": "map",
+          "markdown": "## 230 m shorter than in 1967\n\nThe pink line is 1967."
+        }
+      }
+    },
+    "e801eca0-17fc-4d38-a9f7-6d2de9288fa7": {
+      "parameters": {
+        "color": {},
+        "opacity": 1.0,
+        "source": "a79e7e64-5f3e-4288-9ca7-50f9862bd6ef",
+        "declutter": false,
+        "symbologyState": {
+          "strokeColor": null,
+          "colorRamp": "viridis",
+          "strokeFollowsFill": false,
+          "capStyle": "round",
+          "radius": 5.0,
+          "joinStyle": "round",
+          "stopsOverride": null,
+          "fillColor": null,
+          "mode": "equal interval",
+          "nClasses": 9.0,
+          "method": "color",
+          "vmax": null,
+          "strokeWidth": 1.25,
+          "reverseRamp": false,
+          "fallbackColor": null,
+          "geometryType": null,
+          "vmin": null,
+          "rules": null,
+          "layers": [
+            {
+              "whenOp": null,
+              "when": null,
+              "id": "86163cf6-889c-4765-9e3f-ec5c994c8bec",
+              "rules": [
+                {
+                  "mappings": [
+                    {
+                      "encodings": [
+                        "fill-color"
+                      ],
+                      "fields": null,
+                      "scale": {
+                        "scheme": "constant_rgba",
+                        "params": {
+                          "value": [
+                            46.0,
+                            196.0,
+                            255.0,
+                            0.12
+                          ]
+                        }
+                      }
+                    }
+                  ],
+                  "when": null,
+                  "id": "a5065834-029f-44f5-8bb1-67e44802bc93",
+                  "fields": null,
+                  "whenOp": null
+                },
+                {
+                  "id": "89f2a235-0796-4c34-862b-21fd512352d3",
+                  "whenOp": null,
+                  "fields": null,
+                  "mappings": [
+                    {
+                      "fields": null,
+                      "scale": {
+                        "params": {
+                          "value": [
+                            46.0,
+                            196.0,
+                            255.0,
+                            1.0
+                          ]
+                        },
+                        "scheme": "constant_rgba"
+                      },
+                      "encodings": [
+                        "stroke-color"
+                      ]
+                    }
+                  ],
+                  "when": null
+                },
+                {
+                  "when": null,
+                  "whenOp": null,
+                  "id": "c9732176-7ec0-41d9-879a-68c27c377615",
+                  "mappings": [
+                    {
+                      "fields": null,
+                      "scale": {
+                        "params": {
+                          "value": 4.0
+                        },
+                        "scheme": "constant_num"
+                      },
+                      "encodings": [
+                        "stroke-width"
+                      ]
+                    }
+                  ],
+                  "fields": null
+                }
+              ],
+              "preprocess": null
+            }
+          ]
+        }
+      },
+      "filters": null,
+      "visible": true,
+      "type": "VectorLayer",
+      "name": "2015"
+    },
+    "7dc7c29e-a207-4abb-a675-794a5d18440a": {
+      "parameters": {
+        "extent": [
+          770609.1750164363,
+          5770499.273424398,
+          770609.1750164363,
+          5770499.273424398
+        ],
+        "enableIdentify": false,
+        "transition": {
+          "time": 3.0,
+          "type": "linear"
+        },
+        "bearing": 90.0,
+        "pitch": 50.0,
+        "zoom": 13.6,
+        "layerOverride": [
+          {
+            "color": {},
+            "targetLayer": "d343ef1c-0007-43dd-848b-d5da91f2904e",
+            "visible": false,
+            "opacity": 1.0,
+            "symbologyState": {},
+            "sourceProperties": {}
+          },
+          {
+            "targetLayer": "6317cacd-d11a-43aa-9e3a-49bb8e11c253",
+            "visible": false,
+            "symbologyState": {},
+            "sourceProperties": {},
+            "color": {},
+            "opacity": 1.0
+          },
+          {
+            "color": {},
+            "visible": false,
+            "opacity": 1.0,
+            "targetLayer": "bb794729-2059-407a-8a90-372d1ed9a6ff",
+            "sourceProperties": {},
+            "symbologyState": {}
+          },
+          {
+            "targetLayer": "e801eca0-17fc-4d38-a9f7-6d2de9288fa7",
+            "opacity": 1.0,
+            "visible": false,
+            "color": {},
+            "sourceProperties": {},
+            "symbologyState": {}
+          },
+          {
+            "targetLayer": "72970179-a57a-42f8-8651-930e6977c1a6",
+            "visible": true,
+            "color": {},
+            "sourceProperties": {},
+            "symbologyState": {},
+            "opacity": 1.0
+          }
+        ],
+        "content": {
+          "contentMode": "map",
+          "panelWidth": "24rem",
+          "attachments": {},
+          "image": "",
+          "markdown": "## This is where the ice ends now\n\nThe green line was mapped in 2022.",
+          "imageCaption": "",
+          "paneAlignment": "end"
+        }
+      },
+      "type": "StorySegmentLayer",
+      "visible": true,
+      "name": "Now",
+      "filters": null
+    },
+    "75d732c8-6bb3-4426-a0ce-c32524a197c0": {
+      "name": "1986",
+      "parameters": {
+        "content": {
+          "paneAlignment": "end",
+          "panelWidth": "24rem",
+          "image": "",
+          "imageCaption": "",
+          "attachments": {},
+          "contentMode": "map",
+          "markdown": "## 130 m shorter than in 1967\n\nThe pink line is 1967."
+        },
+        "bearing": 90.0,
+        "zoom": 14.5,
+        "extent": [
+          770609.1750164363,
+          5770499.273424398,
+          770609.1750164363,
+          5770499.273424398
+        ],
+        "enableIdentify": false,
+        "layerOverride": [
+          {
+            "opacity": 1.0,
+            "symbologyState": {},
+            "visible": true,
+            "color": {},
+            "sourceProperties": {},
+            "targetLayer": "d343ef1c-0007-43dd-848b-d5da91f2904e"
+          },
+          {
+            "visible": true,
+            "symbologyState": {},
+            "targetLayer": "6317cacd-d11a-43aa-9e3a-49bb8e11c253",
+            "color": {},
+            "opacity": 1.0,
+            "sourceProperties": {}
+          },
+          {
+            "targetLayer": "bb794729-2059-407a-8a90-372d1ed9a6ff",
+            "opacity": 1.0,
+            "color": {},
+            "visible": false,
+            "sourceProperties": {},
+            "symbologyState": {}
+          },
+          {
+            "sourceProperties": {},
+            "visible": false,
+            "opacity": 1.0,
+            "targetLayer": "e801eca0-17fc-4d38-a9f7-6d2de9288fa7",
+            "symbologyState": {},
+            "color": {}
+          },
+          {
+            "symbologyState": {},
+            "targetLayer": "72970179-a57a-42f8-8651-930e6977c1a6",
+            "opacity": 1.0,
+            "visible": false,
+            "color": {},
+            "sourceProperties": {}
+          }
+        ],
+        "transition": {
+          "type": "linear",
+          "time": 1.5
+        },
+        "pitch": 50.0
+      },
+      "type": "StorySegmentLayer",
+      "filters": null,
+      "visible": true
+    },
+    "bb794729-2059-407a-8a90-372d1ed9a6ff": {
+      "filters": null,
+      "name": "2003",
+      "parameters": {
+        "source": "1d758b4f-2206-480f-b0d9-d0aba5d09fb4",
+        "declutter": false,
+        "opacity": 1.0,
+        "symbologyState": {
+          "strokeWidth": 1.25,
+          "joinStyle": "round",
+          "nClasses": 9.0,
+          "fallbackColor": null,
+          "capStyle": "round",
+          "colorRamp": "viridis",
+          "method": "color",
+          "strokeFollowsFill": false,
+          "rules": null,
+          "layers": [
+            {
+              "whenOp": null,
+              "id": "cfd7b932-be29-4e5e-a754-5b1954fe0c78",
+              "preprocess": null,
+              "rules": [
+                {
+                  "id": "90b1ada2-0360-4e0c-a89d-7bbf79fa1a3c",
+                  "whenOp": null,
+                  "fields": null,
+                  "when": null,
+                  "mappings": [
+                    {
+                      "fields": null,
+                      "encodings": [
+                        "fill-color"
+                      ],
+                      "scale": {
+                        "scheme": "constant_rgba",
+                        "params": {
+                          "value": [
+                            92.0,
+                            124.0,
+                            255.0,
+                            0.12
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "mappings": [
+                    {
+                      "fields": null,
+                      "scale": {
+                        "params": {
+                          "value": [
+                            92.0,
+                            124.0,
+                            255.0,
+                            1.0
+                          ]
+                        },
+                        "scheme": "constant_rgba"
+                      },
+                      "encodings": [
+                        "stroke-color"
+                      ]
+                    }
+                  ],
+                  "fields": null,
+                  "whenOp": null,
+                  "id": "11fe0c89-e0c3-407a-97f9-4d97adb2c183",
+                  "when": null
+                },
+                {
+                  "fields": null,
+                  "whenOp": null,
+                  "id": "56fb5426-7286-4aa4-84e5-503bbf70a1de",
+                  "when": null,
+                  "mappings": [
+                    {
+                      "encodings": [
+                        "stroke-width"
+                      ],
+                      "scale": {
+                        "scheme": "constant_num",
+                        "params": {
+                          "value": 4.0
+                        }
+                      },
+                      "fields": null
+                    }
+                  ]
+                }
+              ],
+              "when": null
+            }
+          ],
+          "geometryType": null,
+          "radius": 5.0,
+          "vmax": null,
+          "mode": "equal interval",
+          "stopsOverride": null,
+          "strokeColor": null,
+          "vmin": null,
+          "fillColor": null,
+          "reverseRamp": false
+        },
+        "color": {}
+      },
+      "type": "VectorLayer",
+      "visible": true
+    },
+    "bb243c2d-f154-4318-a5cc-5a55ab5cb1f1": {
+      "type": "RasterLayer",
+      "name": "Satellite",
+      "visible": true,
+      "filters": null,
+      "parameters": {
+        "source": "0a45856d-f46a-4203-97ea-3e53d18c2516",
+        "opacity": 1.0
+      }
+    },
+    "e522f219-cb9c-48e1-902c-2e504d2e2cbe": {
+      "filters": null,
+      "parameters": {
+        "enableIdentify": false,
+        "layerOverride": [
+          {
+            "color": {},
+            "targetLayer": "d343ef1c-0007-43dd-848b-d5da91f2904e",
+            "visible": true,
+            "symbologyState": {},
+            "sourceProperties": {},
+            "opacity": 1.0
+          },
+          {
+            "visible": true,
+            "targetLayer": "6317cacd-d11a-43aa-9e3a-49bb8e11c253",
+            "opacity": 1.0,
+            "color": {},
+            "symbologyState": {},
+            "sourceProperties": {}
+          },
+          {
+            "color": {},
+            "targetLayer": "bb794729-2059-407a-8a90-372d1ed9a6ff",
+            "visible": true,
+            "symbologyState": {},
+            "opacity": 1.0,
+            "sourceProperties": {}
+          },
+          {
+            "opacity": 1.0,
+            "targetLayer": "e801eca0-17fc-4d38-a9f7-6d2de9288fa7",
+            "symbologyState": {},
+            "visible": true,
+            "color": {},
+            "sourceProperties": {}
+          },
+          {
+            "targetLayer": "72970179-a57a-42f8-8651-930e6977c1a6",
+            "symbologyState": {},
+            "visible": true,
+            "sourceProperties": {},
+            "color": {},
+            "opacity": 1.0
+          }
+        ],
+        "bearing": 80.0,
+        "pitch": 55.0,
+        "extent": [
+          770609.1750164363,
+          5770499.273424398,
+          770609.1750164363,
+          5770499.273424398
+        ],
+        "zoom": 14.3,
+        "transition": {
+          "time": 2.0,
+          "type": "linear"
+        },
+        "content": {
+          "paneAlignment": "end",
+          "attachments": {},
+          "imageCaption": "",
+          "image": "",
+          "markdown": "## 630 m in 55 years\n\nMore than 11 m every year. Pink is 1967, green is 2022.",
+          "panelWidth": "24rem",
+          "contentMode": "map"
+        }
+      },
+      "name": "55 years",
+      "type": "StorySegmentLayer",
+      "visible": true
+    },
+    "89e150fb-598a-4bfa-94a8-c185d2a4e790": {
+      "parameters": {
+        "pitch": 50.0,
+        "transition": {
+          "type": "linear",
+          "time": 2.0
+        },
+        "extent": [
+          770609.1750164363,
+          5770499.273424398,
+          770609.1750164363,
+          5770499.273424398
+        ],
+        "layerOverride": [
+          {
+            "visible": true,
+            "targetLayer": "d343ef1c-0007-43dd-848b-d5da91f2904e",
+            "symbologyState": {},
+            "sourceProperties": {},
+            "opacity": 1.0,
+            "color": {}
+          },
+          {
+            "color": {},
+            "visible": false,
+            "targetLayer": "6317cacd-d11a-43aa-9e3a-49bb8e11c253",
+            "symbologyState": {},
+            "sourceProperties": {},
+            "opacity": 1.0
+          },
+          {
+            "sourceProperties": {},
+            "color": {},
+            "targetLayer": "bb794729-2059-407a-8a90-372d1ed9a6ff",
+            "visible": false,
+            "opacity": 1.0,
+            "symbologyState": {}
+          },
+          {
+            "symbologyState": {},
+            "color": {},
+            "sourceProperties": {},
+            "targetLayer": "e801eca0-17fc-4d38-a9f7-6d2de9288fa7",
+            "opacity": 1.0,
+            "visible": false
+          },
+          {
+            "color": {},
+            "visible": false,
+            "symbologyState": {},
+            "targetLayer": "72970179-a57a-42f8-8651-930e6977c1a6",
+            "sourceProperties": {},
+            "opacity": 1.0
+          }
+        ],
+        "enableIdentify": false,
+        "content": {
+          "attachments": {},
+          "image": "",
+          "markdown": "## In 1967, it reached all the way here",
+          "contentMode": "map",
+          "paneAlignment": "end",
+          "panelWidth": "24rem",
+          "imageCaption": ""
+        },
+        "zoom": 14.5,
+        "bearing": 90.0
+      },
+      "type": "StorySegmentLayer",
+      "filters": null,
+      "visible": true,
+      "name": "1967"
+    },
+    "ea0204a9-23d5-40d4-9918-be4d7f21a9af": {
+      "name": "Terrain",
+      "filters": null,
+      "visible": true,
+      "type": "TerrainLayer",
+      "parameters": {
+        "source": "3db448d8-d796-4431-ae2e-51ac4a2dbbe5",
+        "exaggeration": 1.0,
+        "opacity": 1.0
+      }
+    },
+    "4163d8f8-8ce7-4b6e-9569-506482057ff5": {
+      "parameters": {
+        "layerOverride": [
+          {
+            "color": {},
+            "sourceProperties": {},
+            "visible": true,
+            "opacity": 1.0,
+            "symbologyState": {},
+            "targetLayer": "d343ef1c-0007-43dd-848b-d5da91f2904e"
+          },
+          {
+            "sourceProperties": {},
+            "opacity": 1.0,
+            "targetLayer": "6317cacd-d11a-43aa-9e3a-49bb8e11c253",
+            "visible": false,
+            "symbologyState": {},
+            "color": {}
+          },
+          {
+            "opacity": 1.0,
+            "visible": false,
+            "targetLayer": "bb794729-2059-407a-8a90-372d1ed9a6ff",
+            "symbologyState": {},
+            "sourceProperties": {},
+            "color": {}
+          },
+          {
+            "opacity": 1.0,
+            "sourceProperties": {},
+            "visible": true,
+            "targetLayer": "e801eca0-17fc-4d38-a9f7-6d2de9288fa7",
+            "color": {},
+            "symbologyState": {}
+          },
+          {
+            "visible": false,
+            "symbologyState": {},
+            "color": {},
+            "sourceProperties": {},
+            "opacity": 1.0,
+            "targetLayer": "72970179-a57a-42f8-8651-930e6977c1a6"
+          }
+        ],
+        "enableIdentify": false,
+        "zoom": 14.5,
+        "transition": {
+          "type": "linear",
+          "time": 1.5
+        },
+        "bearing": 90.0,
+        "extent": [
+          770609.1750164363,
+          5770499.273424398,
+          770609.1750164363,
+          5770499.273424398
+        ],
+        "pitch": 50.0,
+        "content": {
+          "attachments": {},
+          "panelWidth": "24rem",
+          "image": "",
+          "imageCaption": "",
+          "contentMode": "map",
+          "paneAlignment": "end",
+          "markdown": "## 560 m shorter than in 1967\n\nThe pink line is 1967."
+        }
+      },
+      "filters": null,
+      "type": "StorySegmentLayer",
+      "visible": true,
+      "name": "2015"
+    },
+    "d6e91217-142a-4a36-9194-8474bec0b48d": {
+      "filters": null,
+      "visible": true,
+      "parameters": {
+        "extent": [
+          771444.0711973858,
+          5764338.606003878,
+          771444.0711973858,
+          5764338.606003878
+        ],
+        "pitch": 60.0,
+        "zoom": 11.8,
+        "layerOverride": [
+          {
+            "targetLayer": "d343ef1c-0007-43dd-848b-d5da91f2904e",
+            "opacity": 1.0,
+            "color": {},
+            "symbologyState": {},
+            "sourceProperties": {},
+            "visible": false
+          },
+          {
+            "opacity": 1.0,
+            "visible": false,
+            "symbologyState": {},
+            "color": {},
+            "sourceProperties": {},
+            "targetLayer": "6317cacd-d11a-43aa-9e3a-49bb8e11c253"
+          },
+          {
+            "targetLayer": "bb794729-2059-407a-8a90-372d1ed9a6ff",
+            "opacity": 1.0,
+            "color": {},
+            "sourceProperties": {},
+            "symbologyState": {},
+            "visible": false
+          },
+          {
+            "color": {},
+            "visible": false,
+            "opacity": 1.0,
+            "targetLayer": "e801eca0-17fc-4d38-a9f7-6d2de9288fa7",
+            "symbologyState": {},
+            "sourceProperties": {}
+          },
+          {
+            "targetLayer": "72970179-a57a-42f8-8651-930e6977c1a6",
+            "visible": true,
+            "color": {},
+            "opacity": 1.0,
+            "symbologyState": {},
+            "sourceProperties": {}
+          }
+        ],
+        "content": {
+          "imageCaption": "",
+          "attachments": {},
+          "panelWidth": "26rem",
+          "paneAlignment": "start",
+          "contentMode": "map",
+          "markdown": "## The biggest glacier in France\n\nIt flows down from Mont Blanc. The green line is its edge in 2022.",
+          "image": ""
+        },
+        "enableIdentify": false,
+        "bearing": 200.0,
+        "transition": {
+          "type": "linear",
+          "time": 2.0
+        }
+      },
+      "type": "StorySegmentLayer",
+      "name": "The Mer de Glace"
+    },
+    "e79b1564-7954-4a6a-a115-bcd625723c04": {
+      "type": "StorySegmentLayer",
+      "visible": true,
+      "name": "2022",
+      "filters": null,
+      "parameters": {
+        "extent": [
+          770609.1750164363,
+          5770499.273424398,
+          770609.1750164363,
+          5770499.273424398
+        ],
+        "enableIdentify": false,
+        "transition": {
+          "time": 1.5,
+          "type": "linear"
+        },
+        "pitch": 50.0,
+        "zoom": 14.5,
+        "layerOverride": [
+          {
+            "opacity": 1.0,
+            "visible": true,
+            "color": {},
+            "sourceProperties": {},
+            "symbologyState": {},
+            "targetLayer": "d343ef1c-0007-43dd-848b-d5da91f2904e"
+          },
+          {
+            "symbologyState": {},
+            "sourceProperties": {},
+            "opacity": 1.0,
+            "color": {},
+            "visible": false,
+            "targetLayer": "6317cacd-d11a-43aa-9e3a-49bb8e11c253"
+          },
+          {
+            "sourceProperties": {},
+            "opacity": 1.0,
+            "targetLayer": "bb794729-2059-407a-8a90-372d1ed9a6ff",
+            "visible": false,
+            "symbologyState": {},
+            "color": {}
+          },
+          {
+            "color": {},
+            "targetLayer": "e801eca0-17fc-4d38-a9f7-6d2de9288fa7",
+            "opacity": 1.0,
+            "visible": false,
+            "sourceProperties": {},
+            "symbologyState": {}
+          },
+          {
+            "symbologyState": {},
+            "targetLayer": "72970179-a57a-42f8-8651-930e6977c1a6",
+            "opacity": 1.0,
+            "sourceProperties": {},
+            "color": {},
+            "visible": true
+          }
+        ],
+        "bearing": 90.0,
+        "content": {
+          "panelWidth": "24rem",
+          "imageCaption": "",
+          "contentMode": "map",
+          "markdown": "## 630 m shorter than in 1967\n\nThe pink line is 1967.",
+          "paneAlignment": "end",
+          "attachments": {},
+          "image": ""
+        }
+      }
+    },
+    "72970179-a57a-42f8-8651-930e6977c1a6": {
+      "visible": true,
+      "filters": null,
+      "parameters": {
+        "declutter": false,
+        "color": {},
+        "symbologyState": {
+          "joinStyle": "round",
+          "geometryType": null,
+          "strokeColor": null,
+          "colorRamp": "viridis",
+          "radius": 5.0,
+          "fallbackColor": null,
+          "strokeWidth": 1.25,
+          "capStyle": "round",
+          "mode": "equal interval",
+          "stopsOverride": null,
+          "fillColor": null,
+          "reverseRamp": false,
+          "vmax": null,
+          "rules": null,
+          "layers": [
+            {
+              "id": "45427683-9e35-4317-80e6-43a6b7516485",
+              "rules": [
+                {
+                  "when": null,
+                  "id": "9757f37f-26d3-4ce4-8d99-18e6adfb2e2d",
+                  "whenOp": null,
+                  "fields": null,
+                  "mappings": [
+                    {
+                      "encodings": [
+                        "fill-color"
+                      ],
+                      "fields": null,
+                      "scale": {
+                        "scheme": "constant_rgba",
+                        "params": {
+                          "value": [
+                            53.0,
+                            242.0,
+                            194.0,
+                            0.12
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "whenOp": null,
+                  "fields": null,
+                  "mappings": [
+                    {
+                      "fields": null,
+                      "scale": {
+                        "scheme": "constant_rgba",
+                        "params": {
+                          "value": [
+                            53.0,
+                            242.0,
+                            194.0,
+                            1.0
+                          ]
+                        }
+                      },
+                      "encodings": [
+                        "stroke-color"
+                      ]
+                    }
+                  ],
+                  "when": null,
+                  "id": "09bb182d-6bac-4e83-be16-74982f0b485c"
+                },
+                {
+                  "whenOp": null,
+                  "mappings": [
+                    {
+                      "scale": {
+                        "scheme": "constant_num",
+                        "params": {
+                          "value": 4.0
+                        }
+                      },
+                      "encodings": [
+                        "stroke-width"
+                      ],
+                      "fields": null
+                    }
+                  ],
+                  "id": "ae1d2ef0-e342-4d76-ae3c-946200373f6a",
+                  "when": null,
+                  "fields": null
+                }
+              ],
+              "whenOp": null,
+              "preprocess": null,
+              "when": null
+            }
+          ],
+          "vmin": null,
+          "nClasses": 9.0,
+          "strokeFollowsFill": false,
+          "method": "color"
+        },
+        "source": "6e5da401-46bd-41dc-a9af-650344bcc79f",
+        "opacity": 1.0
+      },
+      "type": "VectorLayer",
+      "name": "2022"
+    },
+    "6317cacd-d11a-43aa-9e3a-49bb8e11c253": {
+      "name": "1986",
+      "filters": null,
+      "type": "VectorLayer",
+      "parameters": {
+        "opacity": 1.0,
+        "symbologyState": {
+          "nClasses": 9.0,
+          "fallbackColor": null,
+          "fillColor": null,
+          "joinStyle": "round",
+          "geometryType": null,
+          "capStyle": "round",
+          "layers": [
+            {
+              "rules": [
+                {
+                  "id": "bcebab4a-d4d3-4ed8-9f9b-d5003c43f2bb",
+                  "when": null,
+                  "fields": null,
+                  "whenOp": null,
+                  "mappings": [
+                    {
+                      "fields": null,
+                      "scale": {
+                        "scheme": "constant_rgba",
+                        "params": {
+                          "value": [
+                            180.0,
+                            92.0,
+                            255.0,
+                            0.12
+                          ]
+                        }
+                      },
+                      "encodings": [
+                        "fill-color"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "mappings": [
+                    {
+                      "fields": null,
+                      "scale": {
+                        "scheme": "constant_rgba",
+                        "params": {
+                          "value": [
+                            180.0,
+                            92.0,
+                            255.0,
+                            1.0
+                          ]
+                        }
+                      },
+                      "encodings": [
+                        "stroke-color"
+                      ]
+                    }
+                  ],
+                  "when": null,
+                  "whenOp": null,
+                  "fields": null,
+                  "id": "135b689e-cd93-4269-869a-1904eb403a78"
+                },
+                {
+                  "when": null,
+                  "whenOp": null,
+                  "id": "65ad4392-df4e-4e06-be87-7c6c488f3e99",
+                  "mappings": [
+                    {
+                      "encodings": [
+                        "stroke-width"
+                      ],
+                      "fields": null,
+                      "scale": {
+                        "params": {
+                          "value": 4.0
+                        },
+                        "scheme": "constant_num"
+                      }
+                    }
+                  ],
+                  "fields": null
+                }
+              ],
+              "when": null,
+              "whenOp": null,
+              "id": "230bd94a-a908-4b3b-8c87-2c7b35d9c958",
+              "preprocess": null
+            }
+          ],
+          "vmin": null,
+          "vmax": null,
+          "mode": "equal interval",
+          "method": "color",
+          "reverseRamp": false,
+          "strokeFollowsFill": false,
+          "strokeWidth": 1.25,
+          "colorRamp": "viridis",
+          "rules": null,
+          "strokeColor": null,
+          "stopsOverride": null,
+          "radius": 5.0
+        },
+        "color": {},
+        "declutter": false,
+        "source": "44603ee4-0aa2-4f2d-ad57-1c9904aa8dc3"
+      },
+      "visible": true
+    },
+    "64001927-75b3-4a85-909e-216b0a0833fb": {
+      "type": "StorySegmentLayer",
+      "name": "Try it",
+      "parameters": {
+        "pitch": 55.0,
+        "extent": [
+          770609.1750164363,
+          5770499.273424398,
+          770609.1750164363,
+          5770499.273424398
+        ],
+        "bearing": 80.0,
+        "content": {
+          "panelWidth": "24rem",
+          "imageCaption": "",
+          "markdown": "## Try it yourself\n\ngithub.com/arjxn-py/mer-de-glace-story\n\n![QR code](https://raw.githubusercontent.com/arjxn-py/mer-de-glace-story/main/qr-code.png)",
+          "attachments": {},
+          "contentMode": "map",
+          "paneAlignment": "end",
+          "image": ""
+        },
+        "transition": {
+          "time": 1.0,
+          "type": "linear"
+        },
+        "layerOverride": [
+          {
+            "visible": true,
+            "symbologyState": {},
+            "sourceProperties": {},
+            "opacity": 1.0,
+            "color": {},
+            "targetLayer": "d343ef1c-0007-43dd-848b-d5da91f2904e"
+          },
+          {
+            "symbologyState": {},
+            "opacity": 1.0,
+            "sourceProperties": {},
+            "targetLayer": "6317cacd-d11a-43aa-9e3a-49bb8e11c253",
+            "color": {},
+            "visible": true
+          },
+          {
+            "sourceProperties": {},
+            "opacity": 1.0,
+            "visible": true,
+            "targetLayer": "bb794729-2059-407a-8a90-372d1ed9a6ff",
+            "symbologyState": {},
+            "color": {}
+          },
+          {
+            "sourceProperties": {},
+            "targetLayer": "e801eca0-17fc-4d38-a9f7-6d2de9288fa7",
+            "opacity": 1.0,
+            "visible": true,
+            "symbologyState": {},
+            "color": {}
+          },
+          {
+            "sourceProperties": {},
+            "visible": true,
+            "opacity": 1.0,
+            "targetLayer": "72970179-a57a-42f8-8651-930e6977c1a6",
+            "symbologyState": {},
+            "color": {}
+          }
+        ],
+        "enableIdentify": false,
+        "zoom": 14.3
+      },
+      "visible": true,
+      "filters": null
+    }
+  },
+  "metadata": {},
+  "options": {
+    "projection": "EPSG:3857",
+    "longitude": 6.93,
+    "pitch": 60.0,
+    "latitude": 45.9,
+    "zoom": 11.8,
+    "bearing": 200.0,
+    "mapAdapter": "maplibre"
+  },
+  "presets": {},
+  "sources": {
+    "a79e7e64-5f3e-4288-9ca7-50f9862bd6ef": {
+      "type": "GeoJSONSource",
+      "parameters": {
+        "httpHeaders": "",
+        "path": "https://www.glims.org/geoserver/GLIMS/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=GLIMS:GLIMS_Glacier_Outlines&outputFormat=application/json&CQL_FILTER=anlys_id%20IN%20%28707226%29%20AND%20line_type%3D%27glac_bound%27",
+        "data": null
+      },
+      "name": "2015 Source"
+    },
+    "6e5da401-46bd-41dc-a9af-650344bcc79f": {
+      "name": "2022 Source",
+      "parameters": {
+        "data": null,
+        "path": "https://www.glims.org/geoserver/GLIMS/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=GLIMS:GLIMS_Glacier_Outlines&outputFormat=application/json&CQL_FILTER=anlys_id%20IN%20%281077804%2C1077809%29%20AND%20line_type%3D%27glac_bound%27",
+        "httpHeaders": ""
+      },
+      "type": "GeoJSONSource"
+    },
+    "3db448d8-d796-4431-ae2e-51ac4a2dbbe5": {
+      "name": "Terrain Source",
+      "type": "RasterDemSource",
+      "parameters": {
+        "attribution": "",
+        "urlParameters": {},
+        "interpolate": false,
+        "httpHeaders": "",
+        "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"
+      }
+    },
+    "0a45856d-f46a-4203-97ea-3e53d18c2516": {
+      "name": "Satellite Source",
+      "type": "RasterSource",
+      "parameters": {
+        "attribution": "Esri, Maxar, Earthstar Geographics",
+        "provider": "",
+        "maxZoom": 24.0,
+        "htmlAttribution": "Esri, Maxar, Earthstar Geographics",
+        "minZoom": 0.0,
+        "interpolate": false,
+        "bounds": [],
+        "urlParameters": {},
+        "httpHeaders": "",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"
+      }
+    },
+    "7eb3c2c4-6339-49c3-b9eb-1d6bf7aadf88": {
+      "type": "GeoJSONSource",
+      "parameters": {
+        "httpHeaders": "",
+        "path": "https://www.glims.org/geoserver/GLIMS/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=GLIMS:GLIMS_Glacier_Outlines&outputFormat=application/json&CQL_FILTER=anlys_id%20IN%20%28509052%29%20AND%20line_type%3D%27glac_bound%27",
+        "data": null
+      },
+      "name": "1967 Source"
+    },
+    "44603ee4-0aa2-4f2d-ad57-1c9904aa8dc3": {
+      "parameters": {
+        "path": "https://www.glims.org/geoserver/GLIMS/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=GLIMS:GLIMS_Glacier_Outlines&outputFormat=application/json&CQL_FILTER=anlys_id%20IN%20%28121892%2C121897%29%20AND%20line_type%3D%27glac_bound%27",
+        "data": null,
+        "httpHeaders": ""
+      },
+      "type": "GeoJSONSource",
+      "name": "1986 Source"
+    },
+    "1d758b4f-2206-480f-b0d9-d0aba5d09fb4": {
+      "name": "2003 Source",
+      "type": "GeoJSONSource",
+      "parameters": {
+        "httpHeaders": "",
+        "path": "https://www.glims.org/geoserver/GLIMS/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=GLIMS:GLIMS_Glacier_Outlines&outputFormat=application/json&CQL_FILTER=anlys_id%20IN%20%28121356%2C121361%29%20AND%20line_type%3D%27glac_bound%27",
+        "data": null
+      }
+    }
+  },
+  "stories": {
+    "beb2e19a-49a6-4450-b664-99bd7bc5ec2b": {
+      "storySegments": [
+        "d6e91217-142a-4a36-9194-8474bec0b48d",
+        "7dc7c29e-a207-4abb-a675-794a5d18440a",
+        "89e150fb-598a-4bfa-94a8-c185d2a4e790",
+        "75d732c8-6bb3-4426-a0ce-c32524a197c0",
+        "654e7f1d-2994-4770-8a27-beed155ac335",
+        "4163d8f8-8ce7-4b6e-9569-506482057ff5",
+        "e79b1564-7954-4a6a-a115-bcd625723c04",
+        "e522f219-cb9c-48e1-902c-2e504d2e2cbe",
+        "64001927-75b3-4a85-909e-216b0a0833fb"
+      ],
+      "storyType": "Vertical Scroll",
+      "title": "The Mer de Glace, 1967 to 2022"
+    }
+  },
+  "schemaVersion": "0.7.3"
+}
